@@ -4,117 +4,129 @@ version = 4
 
 [[package]]
 name = "aes"
-version = "0.9.0-rc.0"
+version = "0.9.0-rc.2"
 dependencies = [
  "cfg-if",
- "cipher 0.5.0-rc.0",
+ "cipher 0.5.0-rc.3",
  "cpufeatures",
 ]
 
 [[package]]
 name = "aes"
-version = "0.9.0-rc.0"
+version = "0.9.0-rc.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cd4838e4ad37bb032dea137f441d5f71c16c26c068af512e64c5bc13a88cdfc7"
+checksum = "fd9e1c818b25efb32214df89b0ec22f01aa397aaeb718d1022bf0635a3bfd1a8"
 dependencies = [
  "cfg-if",
- "cipher 0.5.0-rc.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "cipher 0.5.0-rc.3 (registry+https://github.com/rust-lang/crates.io-index)",
  "cpufeatures",
 ]
 
 [[package]]
 name = "belt-block"
-version = "0.2.0-rc.0"
+version = "0.2.0-rc.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b9aa0cd4ec3b89021a53caa73cefc5a458cf33b338498e1191916153877bd794"
+checksum = "e34d9cc93a6506887eed92e4e9459c13469eee4ef2b2af305a182ebf53e4d6a3"
 dependencies = [
- "cipher 0.5.0-rc.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "cipher 0.5.0-rc.3 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "belt-ctr"
-version = "0.2.0-rc.0"
+version = "0.2.0-rc.2"
 dependencies = [
  "belt-block",
- "cipher 0.5.0-rc.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "cipher 0.5.0-rc.3 (registry+https://github.com/rust-lang/crates.io-index)",
  "hex-literal",
 ]
 
 [[package]]
 name = "blobby"
-version = "0.4.0-pre.0"
+version = "0.4.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4a859067dcb257cb2ae028cb821399b55140b76fb8b2a360e052fe109019db43"
+checksum = "89af0b093cc13baa4e51e64e65ec2422f7e73aea0e612e5ad3872986671622f1"
 
 [[package]]
-name = "block-padding"
-version = "0.4.0-rc.3"
+name = "block-buffer"
+version = "0.11.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "96eb4cdd6cf1b31d671e9efe75c5d1ec614776856cefbe109ca373554a6d514f"
 dependencies = [
- "hybrid-array 0.3.0",
+ "hybrid-array 0.4.5 (registry+https://github.com/rust-lang/crates.io-index)",
+ "zeroize",
 ]
 
 [[package]]
 name = "block-padding"
-version = "0.4.0-rc.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ee88d14c41bbae2e333f574a27fc73d96fe1039e5a356c20d06a7f2a34cd8e5a"
+version = "0.4.2"
 dependencies = [
- "hybrid-array 0.3.0",
+ "hybrid-array 0.4.5 (registry+https://github.com/rust-lang/crates.io-index)",
+]
+
+[[package]]
+name = "block-padding"
+version = "0.4.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "710f1dd022ef4e93f8a438b4ba958de7f64308434fa6a87104481645cc30068b"
+dependencies = [
+ "hybrid-array 0.4.5 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "cbc"
-version = "0.2.0-rc.0"
+version = "0.2.0-rc.2"
 dependencies = [
- "aes 0.9.0-rc.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "cipher 0.5.0-rc.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "aes 0.9.0-rc.2 (registry+https://github.com/rust-lang/crates.io-index)",
+ "cipher 0.5.0-rc.3 (registry+https://github.com/rust-lang/crates.io-index)",
  "hex-literal",
 ]
 
 [[package]]
 name = "cfb-mode"
-version = "0.9.0-rc.0"
+version = "0.9.0-rc.2"
 dependencies = [
- "aes 0.9.0-rc.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "aes 0.9.0-rc.2 (registry+https://github.com/rust-lang/crates.io-index)",
  "belt-block",
- "cipher 0.5.0-rc.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "cipher 0.5.0-rc.3 (registry+https://github.com/rust-lang/crates.io-index)",
  "hex-literal",
 ]
 
 [[package]]
 name = "cfb8"
-version = "0.9.0-rc.0"
+version = "0.9.0-rc.2"
 dependencies = [
- "aes 0.9.0-rc.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "cipher 0.5.0-rc.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "aes 0.9.0-rc.2 (registry+https://github.com/rust-lang/crates.io-index)",
+ "cipher 0.5.0-rc.3 (registry+https://github.com/rust-lang/crates.io-index)",
  "hex-literal",
 ]
 
 [[package]]
 name = "cfg-if"
-version = "1.0.0"
+version = "1.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "baf1de4339761588bc0619e3cbc0120ee582ebb74b53b4efbf79117bd2da40fd"
+checksum = "2fd1289c04a9ea8cb22300a459a72a385d7c73d3259e2ed7dcb2af674838cfa9"
 
 [[package]]
 name = "cipher"
-version = "0.5.0-rc.0"
+version = "0.5.0-rc.3"
 dependencies = [
  "blobby",
- "crypto-common 0.2.0-rc.3",
- "inout 0.2.0-rc.5",
+ "block-buffer",
+ "crypto-common 0.2.0-rc.8",
+ "inout 0.2.2",
  "zeroize",
 ]
 
 [[package]]
 name = "cipher"
-version = "0.5.0-rc.0"
+version = "0.5.0-rc.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bd4ef774202f1749465fc7cf88d70fc30620e8cacd5429268f4bff7d003bd976"
+checksum = "98d708bac5451350d56398433b19a7889022fa9187df1a769c0edbc3b2c03167"
 dependencies = [
  "blobby",
- "crypto-common 0.2.0-rc.3 (registry+https://github.com/rust-lang/crates.io-index)",
- "inout 0.2.0-rc.4",
+ "block-buffer",
+ "crypto-common 0.2.0-rc.8 (registry+https://github.com/rust-lang/crates.io-index)",
+ "inout 0.2.1",
  "zeroize",
 ]
 
@@ -129,26 +141,26 @@ dependencies = [
 
 [[package]]
 name = "crypto-common"
-version = "0.2.0-rc.3"
+version = "0.2.0-rc.8"
 dependencies = [
- "hybrid-array 0.3.1",
+ "hybrid-array 0.4.5",
 ]
 
 [[package]]
 name = "crypto-common"
-version = "0.2.0-rc.3"
+version = "0.2.0-rc.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8a23fa214dea9efd4dacee5a5614646b30216ae0f05d4bb51bafb50e9da1c5be"
+checksum = "e6165b8029cdc3e765b74d3548f85999ee799d5124877ce45c2c85ca78e4d4aa"
 dependencies = [
- "hybrid-array 0.3.0",
+ "hybrid-array 0.4.5 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "ctr"
-version = "0.10.0-rc.0"
+version = "0.10.0-rc.2"
 dependencies = [
- "aes 0.9.0-rc.0",
- "cipher 0.5.0-rc.0",
+ "aes 0.9.0-rc.2",
+ "cipher 0.5.0-rc.3",
  "hex-literal",
  "kuznyechik",
  "magma",
@@ -156,11 +168,11 @@ dependencies = [
 
 [[package]]
 name = "cts"
-version = "0.7.0-rc.0"
+version = "0.7.0-rc.2"
 dependencies = [
- "aes 0.9.0-rc.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "aes 0.9.0-rc.2 (registry+https://github.com/rust-lang/crates.io-index)",
  "belt-block",
- "cipher 0.5.0-rc.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "cipher 0.5.0-rc.3 (registry+https://github.com/rust-lang/crates.io-index)",
  "hex-literal",
 ]
 
@@ -182,17 +194,7 @@ checksum = "bcaaec4551594c969335c98c903c1397853d4198408ea609190f420500f6be71"
 
 [[package]]
 name = "hybrid-array"
-version = "0.3.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4dab50e193aebe510fe0e40230145820e02f48dae0cf339ea4204e6e708ff7bd"
-dependencies = [
- "typenum",
- "zeroize",
-]
-
-[[package]]
-name = "hybrid-array"
-version = "0.3.1"
+version = "0.4.5"
 dependencies = [
  "generic-array",
  "typenum",
@@ -200,80 +202,90 @@ dependencies = [
 ]
 
 [[package]]
-name = "ige"
-version = "0.2.0-rc.0"
+name = "hybrid-array"
+version = "0.4.5"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f471e0a81b2f90ffc0cb2f951ae04da57de8baa46fa99112b062a5173a5088d0"
 dependencies = [
- "aes 0.9.0-rc.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "cipher 0.5.0-rc.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "typenum",
+ "zeroize",
+]
+
+[[package]]
+name = "ige"
+version = "0.2.0-rc.2"
+dependencies = [
+ "aes 0.9.0-rc.2 (registry+https://github.com/rust-lang/crates.io-index)",
+ "cipher 0.5.0-rc.3 (registry+https://github.com/rust-lang/crates.io-index)",
  "hex-literal",
 ]
 
 [[package]]
 name = "inout"
-version = "0.2.0-rc.4"
+version = "0.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ac5e145e8ade9f74c0a5efc60ccb4e714b0144f7e2220b7ca64254feee71c57f"
+checksum = "c7357b6e7aa75618c7864ebd0634b115a7218b0615f4cb1df33ac3eca23943d4"
 dependencies = [
- "block-padding 0.4.0-rc.3 (registry+https://github.com/rust-lang/crates.io-index)",
- "hybrid-array 0.3.0",
+ "block-padding 0.4.2 (registry+https://github.com/rust-lang/crates.io-index)",
+ "hybrid-array 0.4.5 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "inout"
-version = "0.2.0-rc.5"
+version = "0.2.2"
 dependencies = [
- "block-padding 0.4.0-rc.3",
- "hybrid-array 0.3.1",
+ "block-padding 0.4.2",
+ "hybrid-array 0.4.5",
 ]
 
 [[package]]
 name = "kuznyechik"
-version = "0.9.0-rc.0"
+version = "0.9.0-rc.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "074a7089016bcddb3b8da42f663296a885f8a31ec57a7b795a92b711999ff5aa"
+checksum = "f692f9023c6a17c2646c2751b169c9136d517718505531f2af18bd2b69780f13"
 dependencies = [
  "cfg-if",
- "cipher 0.5.0-rc.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "cipher 0.5.0-rc.3 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "libc"
-version = "0.2.170"
+version = "0.2.175"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "875b3680cb2f8f71bdcf9a30f38d48282f5d3c95cbf9b3fa57269bb5d5c06828"
+checksum = "6a82ae493e598baaea5209805c49bbf2ea7de956d50d7da0da1164f9c6d28543"
 
 [[package]]
 name = "magma"
-version = "0.10.0-rc.0"
+version = "0.10.0-rc.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9d6704a51253dc03b397da9121342836759922371190e5755ccfb21c4db9cef4"
+checksum = "0a050323412d2adf0ad86903bc188640b1abba7da0ab6450e035437fce7596d7"
 dependencies = [
- "cipher 0.5.0-rc.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "cipher 0.5.0-rc.3 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "ofb"
-version = "0.7.0-rc.0"
+version = "0.7.0-rc.2"
 dependencies = [
- "aes 0.9.0-rc.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "cipher 0.5.0-rc.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "aes 0.9.0-rc.2 (registry+https://github.com/rust-lang/crates.io-index)",
+ "cipher 0.5.0-rc.3 (registry+https://github.com/rust-lang/crates.io-index)",
  "hex-literal",
 ]
 
 [[package]]
 name = "pcbc"
-version = "0.2.0-rc.0"
+version = "0.2.0-rc.2"
 dependencies = [
- "aes 0.9.0-rc.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "cipher 0.5.0-rc.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "aes 0.9.0-rc.2 (registry+https://github.com/rust-lang/crates.io-index)",
+ "cipher 0.5.0-rc.3 (registry+https://github.com/rust-lang/crates.io-index)",
  "hex-literal",
 ]
 
 [[package]]
 name = "typenum"
-version = "1.17.0"
+version = "1.18.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "42ff0bf0c66b8238c6f3b578df37d0b7848e55df8577b3f74f92a69acceeb825"
+checksum = "1dccffe3ce07af9386bfd29e80c0ab1a8205a2fc34e4bcd40364df902cfa8f3f"
 
 [[package]]
 name = "version_check"
